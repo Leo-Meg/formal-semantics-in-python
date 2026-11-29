@@ -5,7 +5,7 @@ La logique implémentée sans aucune dépendance, où chaque classe du programme
 **Léo Mégret**  
 Master Linguistique Informatique, Université Paris Cité
 
-> **État du dépôt** — étape 2 sur 5.
+> **État du dépôt** — étape 3 sur 5.
 
 ---
 
@@ -32,8 +32,9 @@ vérité sort.
 |---|---|---|---:|---|
 | **1** | Logique propositionnelle : syntaxe, sémantique, model checking | `src/propositionnel.py` | 28 | [`logique-propositionnelle`](notes/logique-propositionnelle.md) |
 | **2** | Construire des modèles : formes normales et DPLL | `src/sat.py` | 20 | [`formes-normales-et-dpll`](notes/formes-normales-et-dpll.md) |
+| **3** | Logique du premier ordre : quantifier, c'est décomposer l'atome | `src/premier_ordre.py` | 27 | [`logique-du-premier-ordre`](notes/logique-du-premier-ordre.md) |
 
-**48** tests au total.
+**75** tests au total.
 
 ---
 
@@ -45,15 +46,19 @@ Le solveur ne répond pas *faux*, il exhibe le contre-exemple : le sol est mouil
 **2. Construire des modèles : formes normales et DPLL**  
 Sur une chaîne d'implications, DPLL prend zéro décision, gain ×315. Sur le principe des tiroirs il bute — et Haken a démontré en 1985 qu'aucune preuve par résolution de taille polynomiale n'existe.
 
+**3. Logique du premier ordre : quantifier, c'est décomposer l'atome**  
+`∀x∃y aime(x,y)` est VRAI et `∃y∀x aime(x,y)` est FAUX. Mêmes symboles, autre ordre, valeurs opposées — et « tout le monde aime quelqu'un » est ambigu entre les deux.
+
 ---
 
 ## Lancer le code
 
 ```bash
-python -m src.sat
+python -m src.premier_ordre
 
 python -m tests.test_propositionnel
 python -m tests.test_sat
+python -m tests.test_premier_ordre
 ```
 
 ---
