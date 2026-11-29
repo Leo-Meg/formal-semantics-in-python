@@ -5,7 +5,7 @@ Logic implemented with no dependencies, where each class in the program is a cla
 **Léo Mégret**  
 MSc Computational Linguistics, Université Paris Cité
 
-> **Repository status** — step 2 of 5.
+> **Repository status** — step 3 of 5.
 
 ---
 
@@ -31,8 +31,9 @@ The chain runs end to end: a French sentence goes in, a truth value comes out.
 |---|---|---|---:|---|
 | **1** | Propositional logic: syntax, semantics, model checking | `src/propositionnel.py` | 28 | [`logique-propositionnelle`](notes/logique-propositionnelle.md) |
 | **2** | Building models: normal forms and DPLL | `src/sat.py` | 20 | [`formes-normales-et-dpll`](notes/formes-normales-et-dpll.md) |
+| **3** | First-order logic: to quantify is to split the atom | `src/premier_ordre.py` | 27 | [`logique-du-premier-ordre`](notes/logique-du-premier-ordre.md) |
 
-**48** tests in total.
+**75** tests in total.
 
 ---
 
@@ -44,15 +45,19 @@ The solver does not answer *false*, it exhibits the counter-example: the ground 
 **2. Building models: normal forms and DPLL**  
 On a chain of implications DPLL makes zero decisions, a ×315 speed-up. On the pigeonhole principle it hits the wall — and Haken proved in 1985 that no resolution proof of polynomial size exists.
 
+**3. First-order logic: to quantify is to split the atom**  
+`∀x∃y loves(x,y)` is TRUE and `∃y∀x loves(x,y)` is FALSE. Same symbols, different order, opposite values — and French *tout le monde aime quelqu'un* is ambiguous between the two.
+
 ---
 
 ## Running it
 
 ```bash
-python -m src.sat
+python -m src.premier_ordre
 
 python -m tests.test_propositionnel
 python -m tests.test_sat
+python -m tests.test_premier_ordre
 ```
 
 ---
