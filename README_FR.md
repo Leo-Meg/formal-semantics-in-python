@@ -2,10 +2,10 @@
 
 La logique implémentée sans aucune dépendance, où chaque classe du programme est une clause de la définition mathématique.
 
-**Léo Mégret** — implémentation, notes techniques en français.  
-**Haeeul Hwang** — documentation anglaise, documentation coréenne, relecture.
+**Léo Mégret**  
+Master Linguistique Informatique, Université Paris Cité
 
-> **État du dépôt** — étape 2 sur 5, publiée par Léo Mégret.
+> **État du dépôt** — étape 2 sur 5.
 
 ---
 
@@ -28,10 +28,10 @@ vérité sort.
 
 ## Les étapes
 
-| | Étape | Modules | Tests | Publiée par | Note détaillée (français) |
-|---|---|---|---:|---|---|
-| **1** | Logique propositionnelle : syntaxe, sémantique, model checking | `src/propositionnel.py` | 28 | Léo | [`logique-propositionnelle`](notes/logique-propositionnelle.md) |
-| **2** | Construire des modèles : formes normales et DPLL | `src/sat.py` | 20 | Léo | [`formes-normales-et-dpll`](notes/formes-normales-et-dpll.md) |
+| | Étape | Modules | Tests | Note détaillée (français) |
+|---|---|---|---:|---|
+| **1** | Logique propositionnelle : syntaxe, sémantique, model checking | `src/propositionnel.py` | 28 | [`logique-propositionnelle`](notes/logique-propositionnelle.md) |
+| **2** | Construire des modèles : formes normales et DPLL | `src/sat.py` | 20 | [`formes-normales-et-dpll`](notes/formes-normales-et-dpll.md) |
 
 **48** tests au total.
 
@@ -58,7 +58,7 @@ python -m tests.test_sat
 
 ---
 
-## Comment nous travaillons
+## Comment je travaille
 
 **Rien à télécharger.** Le corpus est écrit dans le code. Tous mes
 notebooks de master commençaient par un `wget` vers un serveur universitaire ou
@@ -74,9 +74,8 @@ j'avais rendu était faux ou incomplet, je le dis et je donne le bon.
 que j'attendais, j'écris ce que j'ai trouvé.
 
 **Le code est commenté en français**, parce que c'est la langue dans laquelle je
-l'ai pensé. La documentation est en anglais, et en coréen quand Haeeul est
-passée dessus.
+l'ai pensé. La documentation existe en anglais et en français.
 
 ---
 
-*English: [README.md](README.md) · [CONTRIBUTORS.md](CONTRIBUTORS.md)*
+*English : [README.md](README.md)*

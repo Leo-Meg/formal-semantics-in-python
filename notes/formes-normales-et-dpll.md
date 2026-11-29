@@ -2,7 +2,7 @@
 
 > Étape 2 sur 5 du dépôt.
 
-> **Où j'en suis.** La étape 1 vérifiait des modèles en énumérant `2ⁿ`
+> **Où j'en suis.** L'étape 1 vérifiait des modèles en énumérant `2ⁿ`
 > valuations. Cette étape s'attaque à la seconde moitié du titre du devoir,
 > *model **building***, et implémente l'algorithme qui est encore aujourd'hui
 > le squelette de tous les solveurs SAT.
